@@ -32,7 +32,7 @@ export const TARGETS = {
 
 // ─── Last updated — overwritten by fetch script ───────────────────────────────
 // AUTO-UPDATED
-export const LAST_UPDATED = "2026-11-01";
+export const LAST_UPDATED = "2026-12-02";
 
 // ─── Historical total emissions ───────────────────────────────────────────────
 // Source: DCCEEW National Greenhouse Gas Inventory Quarterly Update
